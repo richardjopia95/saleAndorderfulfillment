@@ -1,7 +1,5 @@
 ﻿using System;
 
-namespace GrocerySalesSystem;
-
 public static class Program
 {
     public static void Main()
